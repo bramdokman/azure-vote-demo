@@ -1,0 +1,22 @@
+[run]
+source = azure-vote
+omit =
+    */tests/*
+    */test_*.py
+    */__init__.py
+    */conftest.py
+    */venv/*
+    */env/*
+
+[report]
+precision = 2
+show_missing = True
+skip_covered = False
+sort = Cover
+
+[html]
+directory = htmlcov
+title = Azure Voting App Test Coverage
+
+[xml]
+output = coverage.xml
