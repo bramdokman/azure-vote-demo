@@ -1,0 +1,14 @@
+Task Completed: Documentation Update - azure-vote-demo
+Worker: main_dff45295
+Requirements:
+# Task: Documentation Update - azure-vote-demo
+
+## Description
+Update and improve documentation for azure-vote-demo
+
+## Requirements
+- Update README
+- Add API documentation
+- Create setup guide
+- Add contributing guidelines
+
