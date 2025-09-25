@@ -1,0 +1,12 @@
+# Application dependencies
+Flask==2.3.3
+redis==4.6.0
+gunicorn==21.2.0
+
+# Testing dependencies
+pytest==7.4.2
+pytest-cov==4.1.0
+pytest-flask==1.2.0
+pytest-mock==3.11.1
+coverage==7.3.1
+fakeredis==2.19.0

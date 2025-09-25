@@ -1,0 +1,32 @@
+[run]
+source = azure-vote
+omit =
+    */tests/*
+    */test_*.py
+    */venv/*
+    */virtualenv/*
+    */.venv/*
+    */dist/*
+    */build/*
+    */__pycache__/*
+
+[report]
+precision = 2
+show_missing = True
+skip_covered = False
+sort = Cover
+
+[html]
+directory = htmlcov
+
+[xml]
+output = coverage.xml
+
+[json]
+output = coverage.json
+pretty_print = True
+
+[paths]
+source =
+    azure-vote/
+    */azure-vote
